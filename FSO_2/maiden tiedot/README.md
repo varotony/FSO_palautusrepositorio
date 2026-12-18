@@ -1,1 +1,1 @@
-Osan 1 tehtävien 1.1-1.5 React-koodi tässä hakemistossa
+Osan 2 tehtävien 2.1-2.20 React-koodi tässä hakemistossa
